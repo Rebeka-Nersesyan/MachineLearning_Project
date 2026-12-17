@@ -1,7 +1,11 @@
 # MachineLearning_Project
 # THE AI UNIVERSE: Structure and Adoption in the AI Ecosystem
 
-A university Machine Learning project. It collects data from Hugging Face, GitHub, arXiv and scraped benchmark leaderboards, and uses machine learning to describe technological profiles in the AI ecosystem and to study which model characteristics are associated with adoption.
+A university Machine Learning project, suipervised by:
+Varazdat Avetisyan, PhD
+Varuzhan Baghdasaryan
+
+It collects data from Hugging Face, GitHub, arXiv and scraped benchmark leaderboards, and uses machine learning to describe technological profiles in the AI ecosystem and to study which model characteristics are associated with adoption.
 
 ## Research question
 How can machine learning, applied to integrated data from Hugging Face, GitHub, arXiv and benchmark leaderboards, uncover the underlying structure of the AI ecosystem, and how do technological profiles differ in adoption across creation cohorts at the time of collection?
