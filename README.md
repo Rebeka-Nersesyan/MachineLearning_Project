@@ -40,7 +40,7 @@ ML_Project/
   notebooks/
     01_data_collection.ipynb           # APIs, Selenium scraping, manifest
     02_data_preprocessing.ipynb        # audit, cleaning, preprocessing, EDA, features
-    Notebook3_machine_learning.ipynb   # classification, clustering, joblib
+    03_ML_modeling.ipynb   # classification, clustering, joblib
   data/raw/  data/processed/           # raw JSON + manifest, clean tables and feature table
   results/figures/  results/tables/    # 29 figures, cleaning log, comparison tables
   models/                              # saved joblib pipelines + model_info.json
