@@ -2,8 +2,7 @@
 # THE AI UNIVERSE: Structure and Adoption in the AI Ecosystem
 
 A university Machine Learning project, suipervised by:
-Varazdat Avetisyan, PhD
-Varuzhan Baghdasaryan
+Varazdat Avetisyan, PhD  |   Varuzhan Baghdasaryan
 
 It collects data from Hugging Face, GitHub, arXiv and scraped benchmark leaderboards, and uses machine learning to describe technological profiles in the AI ecosystem and to study which model characteristics are associated with adoption.
 
